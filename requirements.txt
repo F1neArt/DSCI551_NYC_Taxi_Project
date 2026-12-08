@@ -1,0 +1,5 @@
+pandas
+pyarrow
+numpy
+mysql-connector-python
+ipywidgets
